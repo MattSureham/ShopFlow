@@ -1,0 +1,75 @@
+{
+  "video": {
+    "title": "必看！多功能收纳神器分享",
+    "hook": "这也太香了吧！",
+    "script": "今天给大家推荐多功能收纳神器...",
+    "duration_seconds": 60,
+    "scenes": [
+      {
+        "time": "0-3s",
+        "content": "开场"
+      }
+    ],
+    "captions": [
+      "太香了",
+      "必看"
+    ],
+    "hashtags": [
+      "#好物推荐",
+      "#必看"
+    ],
+    "bgm_suggestions": [
+      "热曲1"
+    ]
+  },
+  "copies": [
+    {
+      "title": "【推荐】多功能收纳神器",
+      "description": "超好用的多功能收纳神器...",
+      "highlights": [
+        "品质好",
+        "性价比高",
+        "售后保障"
+      ],
+      "tags": [
+        "好物",
+        "推荐"
+      ],
+      "call_to_action": "立即购买"
+    },
+    {
+      "title": "【推荐】多功能收纳神器",
+      "description": "超好用的多功能收纳神器...",
+      "highlights": [
+        "品质好",
+        "性价比高",
+        "售后保障"
+      ],
+      "tags": [
+        "好物",
+        "推荐"
+      ],
+      "call_to_action": "立即购买"
+    }
+  ],
+  "social_posts": [
+    {
+      "style": "种草",
+      "title": "推荐好物",
+      "content": "真的好用！",
+      "hashtags": [
+        "#好物推荐"
+      ]
+    }
+  ],
+  "seo_keywords": [
+    "多功能收纳神器推荐",
+    "家居用品必买"
+  ],
+  "ab_variants": {
+    "title_a": "【限时特惠】多功能收纳神器",
+    "title_b": "多功能收纳神器 - 真实测评",
+    "hypothesis": "促销导向标题点击率更高"
+  },
+  "timestamp": "2026-02-26T15:41:21.387559"
+}

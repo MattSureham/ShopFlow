@@ -1,0 +1,39 @@
+{
+  "trends": [
+    {
+      "trend_name": "AI智能产品",
+      "popularity": 9,
+      "category": "科技",
+      "growth_rate": "+45%"
+    },
+    {
+      "trend_name": "健康养生",
+      "popularity": 8,
+      "category": "保健",
+      "growth_rate": "+32%"
+    }
+  ],
+  "competitors": [
+    {
+      "brand_name": "示例品牌",
+      "main_products": [
+        "产品A",
+        "产品B"
+      ],
+      "price_range": "99-299",
+      "strength": "性价比"
+    }
+  ],
+  "pain_points": [
+    "价格太高",
+    "质量不好",
+    "物流太慢",
+    "售后差"
+  ],
+  "opportunities": [
+    "机会1: 解决价格痛点的高性价比产品",
+    "机会2: 解决质量问题的优质产品"
+  ],
+  "summary": "研究了美妆品类，发现2个趋势，1个竞争对手。",
+  "timestamp": "2026-02-26T15:17:02.564409"
+}

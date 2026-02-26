@@ -1,0 +1,57 @@
+{
+  "scheduled_posts": [
+    {
+      "platform": "tiktok",
+      "content_type": "video",
+      "scheduled_time": "2026-02-26T18:00:00.388922",
+      "status": "pending",
+      "content_path": "./output/content/tiktok_video_20260226_154121.json"
+    },
+    {
+      "platform": "tiktok",
+      "content_type": "image",
+      "scheduled_time": "2026-02-26T18:00:00.388949",
+      "status": "pending",
+      "content_path": "./output/content/tiktok_copy_20260226_154121.json"
+    },
+    {
+      "platform": "tiktok",
+      "content_type": "text",
+      "scheduled_time": "2026-02-26T19:00:00.388963",
+      "status": "pending",
+      "content_path": "./output/content/tiktok_copy_20260226_154121.json"
+    },
+    {
+      "platform": "xiaohongshu",
+      "content_type": "video",
+      "scheduled_time": "2026-02-26T20:00:00.388974",
+      "status": "pending",
+      "content_path": "./output/content/xiaohongshu_video_20260226_154121.json"
+    },
+    {
+      "platform": "xiaohongshu",
+      "content_type": "image",
+      "scheduled_time": "2026-02-26T19:00:00.388990",
+      "status": "pending",
+      "content_path": "./output/content/xiaohongshu_copy_20260226_154121.json"
+    },
+    {
+      "platform": "xiaohongshu",
+      "content_type": "text",
+      "scheduled_time": "2026-02-26T20:00:00.389001",
+      "status": "pending",
+      "content_path": "./output/content/xiaohongshu_copy_20260226_154121.json"
+    }
+  ],
+  "post_urls": [],
+  "performance_predictions": {
+    "estimated_views": "1000-5000",
+    "estimated_likes": "50-200",
+    "estimated_conversion": "1-3%",
+    "optimization_tips": [
+      "建议使用热门音乐",
+      "注意发布时间"
+    ]
+  },
+  "timestamp": "2026-02-26T15:41:26.358731"
+}

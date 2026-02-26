@@ -1,0 +1,41 @@
+{
+  "recommendations": [
+    {
+      "name": "多功能收纳神器",
+      "category": "家居用品",
+      "target_audience": "都市白领",
+      "estimated_margin": 45,
+      "competition_level": "low",
+      "trend_score": 6,
+      "risk_level": "low",
+      "reasoning": "解决收纳痛点+低竞争",
+      "score": 85
+    },
+    {
+      "name": "智能便携按摩仪",
+      "category": "健康个护",
+      "target_audience": "上班族人",
+      "estimated_margin": 35,
+      "competition_level": "medium",
+      "trend_score": 8,
+      "risk_level": "low",
+      "reasoning": "健康养生趋势+痛点解决",
+      "score": 82
+    },
+    {
+      "name": "AI智能学习机",
+      "category": "教育硬件",
+      "target_audience": "家长+儿童",
+      "estimated_margin": 40,
+      "competition_level": "high",
+      "trend_score": 9,
+      "risk_level": "medium",
+      "reasoning": "AI趋势+教育刚需",
+      "score": 78
+    }
+  ],
+  "market_analysis": "市场分析：当前市场增长稳定，建议关注高热度趋势产品。",
+  "risk_assessment": "风险评估：整体风险中等，建议关注库存和供应链风险。",
+  "pricing_strategy": "定价策略：建议中等价位起步，根据市场反馈调整。",
+  "timestamp": "2026-02-26T15:41:13.059005"
+}

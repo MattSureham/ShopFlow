@@ -1,0 +1,29 @@
+# E-Commerce AI Pipeline Requirements
+
+# Core
+requests>=2.31.0
+
+# OpenAI compatible APIs
+openai>=1.0.0
+
+# Anthropic
+anthropic>=0.18.0
+
+# Google
+google-generativeai>=0.4.0
+
+# Ollama
+ollama>=0.1.0
+
+# Optional: Web scraping
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+selenium>=4.15.0
+playwright>=1.40.0
+
+# Optional: Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Optional: Visualization
+matplotlib>=3.7.0
